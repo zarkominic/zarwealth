@@ -4,18 +4,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="/compartir.js" defer></script>
 <title>What Are Options and Should Beginners Avoid Them</title>
-<meta name="description" content="Options are one of the most misunderstood financial instruments in investing. Reddit is full of stories of beginners turning $5,000 into $0 overnight...">
+<meta name="description" content="What stock options are, how calls and puts work, a worked example with the arithmetic shown, the ways buyers and sellers can lose money, and what to read first.">
 <link rel="canonical" href="https://www.zarwealth.tech/what-are-options-investing/">
-<meta property="og:title" content="What Are Options and Should Beginners Avoid Them"><meta property="og:description" content="Options are one of the most misunderstood financial instruments in investing. Reddit is full of stories of beginners turning $5,000 into $0 overnight...">
+<meta property="og:title" content="What Are Options and Should Beginners Avoid Them"><meta property="og:description" content="What stock options are, how calls and puts work, a worked example with the arithmetic shown, the ways buyers and sellers can lose money, and what to read first.">
 <meta property="og:type" content="article">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../estilo.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "datePublished": "2026-05-11", "dateModified": "2026-05-11", "headline": "What Are Options and Should Beginners Avoid Them", "description": "Options are one of the most misunderstood financial instruments in investing. Reddit is full of stories of beginners turning $5,000 into $0 overnight...", "inLanguage": "en-US", "author": {"@type": "Person", "name": "Zar"}, "publisher": {"@type": "Organization", "name": "ZarWealth"}, "mainEntityOfPage": "https://www.zarwealth.tech/what-are-options-investing/"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What Is an Options Contract?", "acceptedAnswer": {"@type": "Answer", "text": "An options contract gives you the right, but not the obligation, to buy or sell a stock at a specific price before a specific date. You pay a premium for this right. There are two types: Call option: Gives you the right to buy 100 shares of a stock at the strike price before expiration. You buy calls when you think a stock will go up. Put option: Gives you the right to sell 100 shares at the strike price before expiration. You buy puts when you think a stock will go down, or to protect an exist"}}, {"@type": "Question", "name": "Should Beginners Use Options?", "acceptedAnswer": {"@type": "Answer", "text": "The short answer: probably not, but it depends on what you're trying to do. Red flags that mean you're not ready for options: You don't fully understand how stocks work yet You're hoping to \"get rich quick\" or recover losses You don't understand theta decay and what it means day-to-day You're using money you can't afford to lose You've never read an options chain or understand what the numbers mean Cases where beginner-friendly options strategies make sense: Covered calls: If you own 100 shares "}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "datePublished": "2026-05-11", "dateModified": "2026-12-01", "headline": "What Are Options and Should Beginners Avoid Them", "description": "What stock options are, how calls and puts work, a worked example with the arithmetic shown, the ways buyers and sellers can lose money, and what to read first.", "inLanguage": "en-US", "author": {"@type": "Person", "name": "Zar"}, "publisher": {"@type": "Organization", "name": "ZarWealth"}, "mainEntityOfPage": "https://www.zarwealth.tech/what-are-options-investing/"}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y9D9FSWB1D"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-Y9D9FSWB1D');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What Is an Options Contract?", "acceptedAnswer": {"@type": "Answer", "text": "FINRA describes an option as a derivative that gives the purchaser the right, but not the obligation, to buy or sell a set quantity of an asset at a fixed price by a set date. The seller (or writer) accepts the obligation to buy or sell if the purchaser exercises the right ( FINRA ). Investor.gov's glossary puts it in similar terms: contracts giving the purchaser the right, but not the obligation, to buy or sell a security at a fixed price within a specific period of time ( Investor.gov ). There"}}, {"@type": "Question", "name": "Should Beginners Use Options?", "acceptedAnswer": {"@type": "Answer", "text": "That is a personal decision, and the regulators' own language is cautious. FINRA calls options complex instruments, says they may be appropriate for some investors within a diversified portfolio, and says buying and selling them can be risky. Neither source tells beginners to avoid them or to use them. Some questions to ask yourself first: Could you afford to lose the entire premium on every contract you buy? Do you know what you would owe if you sold a contract and it were assigned? Have you re"}}, {"@type": "Question", "name": "What is the difference between a call and a put?", "acceptedAnswer": {"@type": "Answer", "text": "A call gives the buyer the right to buy the underlying asset at the strike price; a put gives the buyer the right to sell it. Sellers of either take on the matching obligation if assigned."}}, {"@type": "Question", "name": "Can I lose more than I pay for an option?", "acceptedAnswer": {"@type": "Answer", "text": "As a buyer, the premium is your maximum loss, according to FINRA. As a seller, you can lose more than the premium received: FINRA says an uncovered call has a theoretically unlimited maximum loss."}}, {"@type": "Question", "name": "Does one option contract equal one share?", "acceptedAnswer": {"@type": "Answer", "text": "No. A standard-size equity option contract equals 100 shares, so a $2.00 premium per share costs $200 per contract."}}, {"@type": "Question", "name": "What happens if I do nothing at expiration?", "acceptedAnswer": {"@type": "Answer", "text": "If the option is out of the money, it expires worthless and a buyer loses the premium. FINRA says in-the-money standardized equity options are generally exercised automatically, so a call buyer needs the funds to buy the shares or should close the position first."}}, {"@type": "Question", "name": "Do I need broker approval to trade options?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. FINRA says trading options requires specific approval from your brokerage firm, with levels that depend on the firm's criteria."}}, {"@type": "Question", "name": "Where can I read the official risk disclosure?", "acceptedAnswer": {"@type": "Answer", "text": "In Characteristics and Risks of Standardized Options , which the OCC publishes and brokers must distribute to options customers."}}]}</script>
 <meta property="og:url" content="https://www.zarwealth.tech/what-are-options-investing/">
 <meta property="og:site_name" content="ZarWealth">
 <meta property="og:locale" content="en_US">
@@ -25,17 +25,17 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="What Are Options and Should Beginners Avoid Them">
 <meta property="article:published_time" content="2026-05-11">
-<meta property="article:modified_time" content="2026-05-11">
+<meta property="article:modified_time" content="2026-12-01">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="What Are Options and Should Beginners Avoid Them">
-<meta name="twitter:description" content="Options are one of the most misunderstood financial instruments in investing. Reddit is full of stories of beginners turning $5,000 into $0 overnight...">
+<meta name="twitter:description" content="What stock options are, how calls and puts work, a worked example with the arithmetic shown, the ways buyers and sellers can lose money, and what to read first.">
 <meta name="twitter:image" content="https://www.zarwealth.tech/imagenes/og/what-are-options-investing.jpg">
 <meta name="twitter:image:alt" content="What Are Options and Should Beginners Avoid Them">
 </head><body>
 
 <header class="cab">
   <div class="cab-in">
-    <nav><a href="../">Home</a></nav>
+    <nav><a href="../">Home</a> <a href="../es-us/">Español</a></nav>
     <a class="marca" href="../">Zar<span>Wealth</span></a>
     <span class="hueco"></span>
   </div>
@@ -46,111 +46,136 @@
     <div class="cabecera">
       
       <h1>What Are Options and Should Beginners Avoid Them</h1>
-      <p class="bajada">Options are one of the most misunderstood financial instruments in investing. Reddit is full of stories of beginners turning $5,000 into $0 overnight...</p>
-      <p class="firma"><span class="avatar">Z</span> Zar · 11 May 2026 · 5 min read</p>
+      <p class="bajada">What stock options are, how calls and puts work, a worked example with the arithmetic shown, the ways buyers and sellers can lose money, and what to read first.</p>
+      <p class="firma"><span class="avatar">Z</span> Zar · May 11, 2026 — 10 min read</p>
       <!--compartir:arriba--><div class="compartir compartir-arriba" role="group" aria-label="Share this article" data-url="https://www.zarwealth.tech/what-are-options-investing/" data-titulo="What Are Options and Should Beginners Avoid Them"><ul><li><a class="red red-x" href="https://x.com/intent/post?url=https%3A%2F%2Fwww.zarwealth.tech%2Fwhat-are-options-investing%2F&amp;text=What%20Are%20Options%20and%20Should%20Beginners%20Avoid%20Them" target="_blank" rel="noopener" data-red="x" aria-label="Share on X" title="X"><svg aria-hidden="true" focusable="false"><use href="/iconos-redes.svg#x"/></svg></a></li><li><a class="red red-facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.zarwealth.tech%2Fwhat-are-options-investing%2F" target="_blank" rel="noopener" data-red="facebook" aria-label="Share on Facebook" title="Facebook"><svg aria-hidden="true" focusable="false"><use href="/iconos-redes.svg#facebook"/></svg></a></li><li><a class="red red-linkedin" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.zarwealth.tech%2Fwhat-are-options-investing%2F" target="_blank" rel="noopener" data-red="linkedin" aria-label="Share on LinkedIn" title="LinkedIn"><svg aria-hidden="true" focusable="false"><use href="/iconos-redes.svg#linkedin"/></svg></a></li><li><a class="red red-whatsapp" href="https://wa.me/?text=What%20Are%20Options%20and%20Should%20Beginners%20Avoid%20Them%20https%3A%2F%2Fwww.zarwealth.tech%2Fwhat-are-options-investing%2F" target="_blank" rel="noopener" data-red="whatsapp" aria-label="Share on WhatsApp" title="WhatsApp"><svg aria-hidden="true" focusable="false"><use href="/iconos-redes.svg#whatsapp"/></svg></a></li><li><a class="red red-reddit" href="https://www.reddit.com/submit?url=https%3A%2F%2Fwww.zarwealth.tech%2Fwhat-are-options-investing%2F&amp;title=What%20Are%20Options%20and%20Should%20Beginners%20Avoid%20Them" target="_blank" rel="noopener" data-red="reddit" aria-label="Share on Reddit" title="Reddit"><svg aria-hidden="true" focusable="false"><use href="/iconos-redes.svg#reddit"/></svg></a></li><li><a class="red red-correo" href="mailto:?subject=What%20Are%20Options%20and%20Should%20Beginners%20Avoid%20Them&amp;body=What%20Are%20Options%20and%20Should%20Beginners%20Avoid%20Them%0A%0Ahttps%3A%2F%2Fwww.zarwealth.tech%2Fwhat-are-options-investing%2F" data-red="email" aria-label="Email" title="Email"><svg aria-hidden="true" focusable="false"><use href="/iconos-redes.svg#correo"/></svg></a></li><li hidden><button type="button" class="red red-copiar" data-copiar="https://www.zarwealth.tech/what-are-options-investing/" data-hecho="Link copied" aria-label="Copy link" title="Copy link"><svg aria-hidden="true" focusable="false"><use href="/iconos-redes.svg#enlace"/></svg><svg aria-hidden="true" focusable="false"><use href="/iconos-redes.svg#hecho"/></svg></button></li><li hidden><button type="button" class="red red-mas" data-nativo aria-label="More" title="More"><svg aria-hidden="true" focusable="false"><use href="/iconos-redes.svg#mas"/></svg></button></li></ul></div><!--/compartir-->
     </div>
-    <img class="portada" src="https://images.unsplash.com/photo-1633158829585-23ba8f7c8caf?w=1200&q=80" alt="What Are Options and Should Beginners Avoid Them">
-    <aside class="lateral"><nav aria-label="On this page"><p class="lateral-t">On this page</p><ol><li><a href="#what-is-an-options-contract">What Is an Options Contract?</a></li><li><a href="#how-options-work-a-simple-example">How Options Work: A Simple Example</a></li><li><a href="#the-greeks-what-drives-option-prices">The Greeks: What Drives Option Prices</a></li><li><a href="#should-beginners-use-options">Should Beginners Use Options?</a></li><li><a href="#why-most-option-buyers-lose-money">Why Most Option Buyers Lose Money</a></li><li><a href="#better-alternatives-for-beginners">Better Alternatives for Beginners</a></li><li><a href="#if-you-still-want-to-learn-options">If You Still Want to Learn Options</a></li><li><a href="#%F0%9F%93%A5-free-download-the-10-step-financial-independence-checklist">Free download: The 10-Step Financial Independence Checklist</a></li></ol></nav><div class="lateral-rel"><p class="lateral-t">Related</p><ul><li><a href="/what-is-margin-trading-and-why-beginners-should-avoid-it/">What Is Margin Trading and Why Beginners Should Avoid It</a></li><li><a href="/what-is-a-bond-and-should-you-own-them/">What Is a Bond and Should You Own Them?</a></li><li><a href="/best-fidelity-funds-for-beginners-in-2026/">Best Fidelity Funds for Beginners in 2027</a></li><li><a href="/best-investing-apps-for-beginners-in-2026/">Best Investing Apps for Beginners in 2027</a></li></ul></div></aside>
+    <img class="portada" src="https://images.unsplash.com/photo-1633158829585-23ba8f7c8caf?w=1200&amp;q=80" alt="What Are Options and Should Beginners Avoid Them">
+    <aside class="lateral"><nav aria-label="On this page"><p class="lateral-t">On this page</p><ol><li><a href="#what-is-an-options-contract">What Is an Options Contract?</a></li><li><a href="#how-options-work-a-simple-example">How Options Work: A Simple Example</a></li><li><a href="#the-greeks-what-drives-option-prices">What Moves an Option&#x27;s Price</a></li><li><a href="#should-beginners-use-options">Should Beginners Use Options?</a></li><li><a href="#why-most-option-buyers-lose-money">How Buyers and Sellers Can Lose Money</a></li><li><a href="#better-alternatives-for-beginners">Alternatives to Consider First</a></li><li><a href="#if-you-still-want-to-learn-options">If You Still Want to Learn Options</a></li><li><a href="#faq">Frequently asked questions</a></li><li><a href="#%F0%9F%93%A5-free-download-the-10-step-financial-independence-checklist">Free download: The 10-Step Financial Independence Checklist</a></li><li><a href="#what-changed">What changed</a></li><li><a href="#sources">Sources</a></li></ol></nav><div class="lateral-rel"><p class="lateral-t">Related</p><ul><li><a href="/what-is-margin-trading-and-why-beginners-should-avoid-it/">What Is Margin Trading and Why Beginners Should Avoid It</a></li><li><a href="/what-is-a-bond-and-should-you-own-them/">What Is a Bond and Should You Own Them?</a></li><li><a href="/best-fidelity-funds-for-beginners-in-2026/">Best Fidelity Funds for Beginners in 2027</a></li><li><a href="/best-investing-apps-for-beginners-in-2026/">Best Investing Apps for Beginners in 2027</a></li></ul></div></aside>
     <div class="contenido">
-
+<p>An option is a contract that gives the buyer the right, but not the obligation, to buy (a call) or sell (a put) an asset at a fixed price by a set date. The buyer pays a premium and can lose all of it; the seller takes on an obligation and can lose far more than the premium received.</p>
 
 <p style="font-size:13px;color:var(--color-muted);margin-bottom:24px">Part of our <a href="https://zarwealth.tech/investing-guide/" style="color:var(--color-accent);font-weight:600">Complete Investing Guide</a></p>
 
-<p>Options are one of the most misunderstood financial instruments in investing. Reddit is full of stories of beginners turning $5,000 into $0 overnight, and a few legendary wins that inspired others to try. The reality is more nuanced.</p><p>Options are powerful tools. In the right hands, they manage risk and generate income. In inexperienced hands, they cause rapid, total losses. This guide explains what options are, how they work, and whether beginners should touch them at all.</p><h2 id="what-is-an-options-contract">What Is an Options Contract?</h2><p>An options contract gives you the right, but not the obligation, to buy or sell a stock at a specific price before a specific date. You pay a premium for this right.</p><p>There are two types:</p>
+<p>This guide explains calls, puts and the terms around them, walks through two hypothetical trades with the arithmetic in view, lists the main risks, and covers the broker approval and disclosure document you meet before trading. It is education, not personal advice.</p>
+
+<h2 id="what-is-an-options-contract">What Is an Options Contract?</h2>
+<p>FINRA describes an option as a derivative that gives the purchaser the right, but not the obligation, to buy or sell a set quantity of an asset at a fixed price by a set date. The seller (or writer) accepts the obligation to buy or sell if the purchaser exercises the right (<a href="https://www.finra.org/investors/investing/investment-products/options" rel="nofollow">FINRA</a>). Investor.gov's glossary puts it in similar terms: contracts giving the purchaser the right, but not the obligation, to buy or sell a security at a fixed price within a specific period of time (<a href="https://www.investor.gov/introduction-investing/investing-basics/glossary/options" rel="nofollow">Investor.gov</a>).</p>
+<p>There are two types:</p>
 
 <ul style="margin:16px 0;padding-left:24px">
-<li><strong>Call option:</strong> Gives you the right to <em>buy</em> 100 shares of a stock at the strike price before expiration. You buy calls when you think a stock will go up.</li>
-<li><strong>Put option:</strong> Gives you the right to <em>sell</em> 100 shares at the strike price before expiration. You buy puts when you think a stock will go down, or to protect an existing position.</li>
+<li><strong>Call option:</strong> gives the buyer the right to <em>buy</em> the underlying asset at the strike price. The seller must sell if the contract is assigned.</li>
+<li><strong>Put option:</strong> gives the buyer the right to <em>sell</em> the underlying asset at the strike price. The seller must buy if the contract is assigned.</li>
 </ul>
 
-<p>Key terms to know:</p>
+<p>The price paid for the option is the premium. According to FINRA, a standard-size equity option contract equals 100 shares of the underlying security, and the premium can change often.</p>
 
-<table border="1" cellpadding="8" cellspacing="0" style="border-collapse:collapse;width:100%;margin:20px 0;font-size:14px"><thead class="text-left"><tr><th scope="col" class="text-text-100 border-b-0.5 border-border-300/60 py-2 pr-4 align-top font-bold">Term</th><th scope="col" class="text-text-100 border-b-0.5 border-border-300/60 py-2 pr-4 align-top font-bold">Definition</th></tr></thead><tbody><tr><td class="border-b-0.5 border-border-300/30 py-2 pr-4 align-top">Strike price</td><td class="border-b-0.5 border-border-300/30 py-2 pr-4 align-top">The price at which you can buy or sell the stock</td></tr><tr><td class="border-b-0.5 border-border-300/30 py-2 pr-4 align-top">Expiration date</td><td class="border-b-0.5 border-border-300/30 py-2 pr-4 align-top">The date after which the contract is worthless if not exercised</td></tr><tr><td class="border-b-0.5 border-border-300/30 py-2 pr-4 align-top">Premium</td><td class="border-b-0.5 border-border-300/30 py-2 pr-4 align-top">The price you pay for the contract (your maximum loss as a buyer)</td></tr><tr><td class="border-b-0.5 border-border-300/30 py-2 pr-4 align-top">In the money (ITM)</td><td class="border-b-0.5 border-border-300/30 py-2 pr-4 align-top">The option has intrinsic value (stock is above strike for calls)</td></tr><tr><td class="border-b-0.5 border-border-300/30 py-2 pr-4 align-top">Out of the money (OTM)</td><td class="border-b-0.5 border-border-300/30 py-2 pr-4 align-top">The option has no intrinsic value; pure time value</td></tr></tbody></table>
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse:collapse;width:100%;margin:20px 0;font-size:14px"><thead><tr><th scope="col">Term</th><th scope="col">Meaning</th></tr></thead><tbody>
+<tr><td>Strike price</td><td>The fixed price at which the contract may be exercised</td></tr>
+<tr><td>Expiration date</td><td>The date by which the buyer must exercise if they wish to; the last day the contract is valid</td></tr>
+<tr><td>Premium</td><td>The price of the option; for the buyer it is the maximum loss</td></tr>
+<tr><td>Assignment</td><td>The seller is required to meet the contract's terms: sell (call) or buy (put) at the strike price</td></tr>
+<tr><td>In the money</td><td>The market price is above the strike for a call, or below it for a put</td></tr>
+<tr><td>At the money</td><td>The market price equals the strike price</td></tr>
+</tbody></table>
 
-<h2 id="how-options-work-a-simple-example">How Options Work: A Simple Example</h2><p>Say Apple stock trades at $200. You think it will rise to $220 within 30 days. You could:</p>
+<p>FINRA also notes that U.S. equity options are American-style, meaning they can be exercised at any time between purchase and expiration, and that in-the-money standardized equity options are generally exercised automatically at expiration.</p>
+
+<h2 id="how-options-work-a-simple-example">How Options Work: A Simple Example</h2>
+<p>These are hypothetical numbers, not a real stock or a real quote. Say a stock trades at $50.00 and you buy one call with a $50.00 strike for a premium of $2.00 per share. One contract covers 100 shares, so you pay $2.00 &times; 100 = $200. Ignoring commissions, here is the result at expiration:</p>
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse:collapse;width:100%;margin:20px 0;font-size:14px"><thead><tr><th scope="col">Stock price at expiration</th><th scope="col">Call value (100 shares &times; amount above $50.00)</th><th scope="col">Your result after the $200 premium</th></tr></thead><tbody>
+<tr><td>$45.00</td><td>$0</td><td>&minus;$200 (the whole premium)</td></tr>
+<tr><td>$50.00</td><td>$0</td><td>&minus;$200</td></tr>
+<tr><td>$52.00</td><td>$200</td><td>$0 (break-even: $50.00 + $2.00)</td></tr>
+<tr><td>$55.00</td><td>$500</td><td>+$300</td></tr>
+<tr><td>$60.00</td><td>$1,000</td><td>+$800</td></tr>
+</tbody></table>
+
+<p>For comparison, buying 100 shares at $50.00 costs $5,000, so the option controls the same shares for $200. That is the leverage FINRA describes: a premium that is small relative to the underlying, with a large percentage gain from a small move, and losses that are magnified too. The buyer here cannot lose more than $200, but can lose all of it.</p>
+
+<p>A put works in mirror image. Say you buy one put with a $50.00 strike for $1.50 per share, or $150. At expiration the put is worth 100 &times; ($50.00 &minus; stock price) if the stock is below $50.00, and nothing otherwise: at $40.00 it is worth $1,000 (+$850 after the premium), at $48.50 you break even, and at $50.00 or above you lose the $150.</p>
+
+<p>Now the other side. The person who sold the $2.00 call keeps the $200 if the stock ends at or below $50.00, breaks even at $52.00, and loses $300 at $55.00 and $800 at $60.00, with no ceiling as the price keeps rising. FINRA says the seller's maximum profit is the premium received and that an uncovered (naked) call has a theoretically unlimited maximum loss. The seller of the $1.50 put keeps $150 if the stock stays at or above $50.00; if the stock fell to zero, the seller would have to pay $5,000 for shares worth nothing, a loss of $4,850 after the premium.</p>
+
+<h2 id="the-greeks-what-drives-option-prices">What Moves an Option's Price</h2>
+<p>The table above shows value only at expiration. Before then, an option's premium changes with the price of the underlying and a number of other factors (FINRA). That is why FINRA says an option holder can have a paper profit one day and a paper loss the next, and that profits are not guaranteed until the position is closed or the contract expires.</p>
+<p>A holder can also close a position before expiration instead of exercising. FINRA describes the buyer's exit as a closing sale of the same contract and the seller's as a closing purchase. This article does not cover option pricing models or their sensitivity measures (the "Greeks").</p>
+
+<h2 id="should-beginners-use-options">Should Beginners Use Options?</h2>
+<p>That is a personal decision, and the regulators' own language is cautious. FINRA calls options complex instruments, says they may be appropriate for some investors within a diversified portfolio, and says buying and selling them can be risky. Neither source tells beginners to avoid them or to use them. Some questions to ask yourself first:</p>
 
 <ul style="margin:16px 0;padding-left:24px">
-<li><strong>Buy 10 shares:</strong> Cost $2,000. If it rises to $220, you make $200 (10%).</li>
-<li><strong>Buy a call option:</strong> Pay $300 for the right to buy 100 shares at $200. If Apple hits $220, your option is worth at least $2,000, a 567% gain. If Apple stays at $200 or falls, your $300 is gone.</li>
+<li>Could you afford to lose the entire premium on every contract you buy?</li>
+<li>Do you know what you would owe if you sold a contract and it were assigned?</li>
+<li>Have you read the options disclosure document your broker gives you (see below)?</li>
+<li>Are you comfortable with the contract's size? One contract controls 100 shares.</li>
 </ul>
 
-<p>That leverage is exactly what attracts beginners, and exactly what destroys them. Options amplify both gains and losses. And unlike stocks, they can expire worthless in days.</p><h2 id="the-greeks-what-drives-option-prices">The Greeks: What Drives Option Prices</h2>
+<p>Strategies that combine options with shares you own exist, such as selling a call against shares you hold. FINRA describes that covered call as generating income with the risk of losing the upside of the shares if the option is exercised. We cover the mechanics in <a href="https://www.zarwealth.tech/what-is-a-covered-call-and-how-does-it-generate-income/">What Is a Covered Call and How Does It Generate Income</a>.</p>
 
-<p>Option prices move based on several factors, collectively called "the Greeks." You don't need to master them to understand options, but you should know they exist:</p>
+<p>Before exploring options, make sure you understand how risk works in a portfolio: <a href="https://www.zarwealth.tech/what-is-beta-in-investing-and-how-to-use-it/">what beta means</a> and <a href="https://www.zarwealth.tech/what-is-stock-volatility-and-how-to-handle-it/">what stock volatility is and how to handle it</a> are good starting points.</p>
+
+<h2 id="why-most-option-buyers-lose-money">How Buyers and Sellers Can Lose Money</h2>
+<p>According to FINRA, trading options can carry significant risk of loss beyond your initial investment, and the risks differ for buyers and sellers. Its risk overview, plus one point from its key terms, covers:</p>
 
 <ul style="margin:16px 0;padding-left:24px">
-<li><strong>Delta:</strong> How much the option price moves per $1 move in the stock. A delta of 0.5 means the option gains $0.50 for every $1 the stock gains.</li>
-<li><strong>Theta (time decay):</strong> Options lose value every day as expiration approaches. Buying options is a race against time.</li>
-<li><strong>Vega (volatility):</strong> Options are more valuable when volatility is high. Buying options right before a major event (earnings, Fed announcement) often means paying a high "volatility premium" that collapses afterward.</li>
-<li><strong>Gamma:</strong> How fast delta changes. High gamma near expiration means prices swing wildly.</li>
+<li><strong>Total loss of the premium:</strong> if an option expires out of the money, it is worthless and the buyer loses the premium paid (FINRA's Expiration Date entry).</li>
+<li><strong>Assignment risk:</strong> for sellers of equity options, assignment can happen at any time. Risk is higher the day before an ex-dividend date, because holders of in-the-money positions may exercise early to capture the dividend.</li>
+<li><strong>Expiration risk:</strong> an in-the-money call is generally exercised automatically, and the owner should have the money to buy the shares. For a $100 strike, that is $10,000 per contract.</li>
+<li><strong>Margin risk:</strong> some short positions carry margin requirements. If the market moves against the seller, the seller may have to deposit significant additional funds, and if not, the firm can liquidate the position and other securities without notice. See <a href="https://www.zarwealth.tech/what-is-margin-trading-and-why-beginners-should-avoid-it/">What Is Margin Trading and Why Beginners Should Avoid It</a>.</li>
+<li><strong>Pin risk:</strong> when the stock closes at or very near the strike at expiration, buyers must decide whether to exercise and sellers do not know whether they will be assigned.</li>
 </ul>
 
-<p>Time decay (theta) is the most important concept for beginners. Every day you hold a purchased option, it loses value, even if the stock doesn't move. This is why most option buyers lose money.</p><h2 id="should-beginners-use-options">Should Beginners Use Options?</h2><p>The short answer: probably not, but it depends on what you're trying to do.</p><p>Red flags that mean you're not ready for options:</p>
+<h2 id="better-alternatives-for-beginners">Alternatives to Consider First</h2>
+<p>If your goal is long-term growth or lowering risk, you do not need options to pursue it. Two ideas from elsewhere on this site: spreading regular contributions over time with <a href="https://www.zarwealth.tech/what-is-dollar-cost-averaging/">dollar-cost averaging</a>, and spreading holdings across asset classes with a <a href="https://www.zarwealth.tech/what-is-portfolio-diversification/">diversified portfolio</a>. Neither removes the risk of loss, but neither involves an expiration date or an obligation to buy or sell at a set price.</p>
 
-<ul style="margin:16px 0;padding-left:24px">
-<li>You don't fully understand how stocks work yet</li>
-<li>You're hoping to "get rich quick" or recover losses</li>
-<li>You don't understand theta decay and what it means day-to-day</li>
-<li>You're using money you can't afford to lose</li>
-<li>You've never read an options chain or understand what the numbers mean</li>
-</ul>
+<h2 id="if-you-still-want-to-learn-options">If You Still Want to Learn Options</h2>
+<p>Before you can trade options, FINRA says, your brokerage firm must approve your account for a specific level of options trading, because some strategies involve substantial risk. You fill out the firm's options agreement, and approval levels depend on the firm. The policy is designed to protect investors from trading beyond their abilities or financial means and to protect firms against defaults on margin accounts.</p>
+<p>FINRA and the Options Clearing Corporation (OCC) both point to the same document: <em>Characteristics and Risks of Standardized Options</em>, also called the options disclosure document. The OCC says investors must read a copy before buying or selling an option, and its page lists the June 2024 version as the current one. Read it before you trade, and ask your broker which approval level a given strategy needs.</p>
 
-<p>Cases where beginner-friendly options strategies make sense:</p>
+<h2 id="faq">Frequently asked questions</h2>
+<h3>What is the difference between a call and a put?</h3>
+<p>A call gives the buyer the right to buy the underlying asset at the strike price; a put gives the buyer the right to sell it. Sellers of either take on the matching obligation if assigned.</p>
+<h3>Can I lose more than I pay for an option?</h3>
+<p>As a buyer, the premium is your maximum loss, according to FINRA. As a seller, you can lose more than the premium received: FINRA says an uncovered call has a theoretically unlimited maximum loss.</p>
+<h3>Does one option contract equal one share?</h3>
+<p>No. A standard-size equity option contract equals 100 shares, so a $2.00 premium per share costs $200 per contract.</p>
+<h3>What happens if I do nothing at expiration?</h3>
+<p>If the option is out of the money, it expires worthless and a buyer loses the premium. FINRA says in-the-money standardized equity options are generally exercised automatically, so a call buyer needs the funds to buy the shares or should close the position first.</p>
+<h3>Do I need broker approval to trade options?</h3>
+<p>Yes. FINRA says trading options requires specific approval from your brokerage firm, with levels that depend on the firm's criteria.</p>
+<h3>Where can I read the official risk disclosure?</h3>
+<p>In <em>Characteristics and Risks of Standardized Options</em>, which the OCC publishes and brokers must distribute to options customers.</p>
 
-<ul style="margin:16px 0;padding-left:24px">
-<li><strong>Covered calls:</strong> If you own 100 shares of a stock, you can sell a call option against it to generate income. This is low-risk and a common starting point.</li>
-<li><strong>Protective puts:</strong> Buying a put on a stock you already own to limit downside risk. Think of it as insurance.</li>
-<li><strong>Cash-secured puts:</strong> Selling a put on a stock you'd be happy to own at a lower price, collecting premium while waiting.</li>
-</ul>
-
-<p>These strategies are used by experienced investors to reduce risk, not increase it. They're very different from buying speculative OTM calls hoping for a 10x return.</p>
-
-<p>Before exploring options, make sure you're solid on the basics: understand <a href="https://www.zarwealth.tech/what-is-beta-in-investing-and-how-to-use-it/">what beta means and how risk works in a portfolio</a> first.</p>
-
-<h2 id="why-most-option-buyers-lose-money">Why Most Option Buyers Lose Money</h2><p>Studies consistently show that 70–80% of options expire worthless. This means most option buyers lose their entire premium. The sellers of options (who collect premium) profit more often, but they face unlimited risk in some strategies.</p><p>The options market is dominated by professionals, institutions, and market makers with sophisticated pricing models. Retail investors consistently underperform in options because they:</p>
-
-<ul style="margin:16px 0;padding-left:24px">
-<li>Buy out-of-the-money options with low probability of profit</li>
-<li>Hold too close to expiration where theta decay accelerates</li>
-<li>Overpay during high-volatility periods (e.g., around earnings)</li>
-<li>Treat options like lottery tickets rather than hedging tools</li>
-</ul>
-
-<h2 id="better-alternatives-for-beginners">Better Alternatives for Beginners</h2><p>If you want growth, leverage, or downside protection, there are simpler approaches:</p>
-
-<ul style="margin:16px 0;padding-left:24px">
-<li><strong>Broad index ETFs:</strong> Higher long-term expected return than most options strategies, with full transparency and low fees.</li>
-<li><strong>Dollar-cost averaging:</strong> Regular contributions remove the need to time the market, which is what most options bets are really about.</li>
-<li><strong>Diversification:</strong> Proper asset allocation reduces risk far more reliably than buying puts as "insurance."</li>
-</ul>
-
-<p>A well-built <a href="https://www.zarwealth.tech/what-is-portfolio-diversification/">diversified portfolio</a> gives most investors better risk-adjusted returns than options strategies, without the complexity or time commitment.</p>
-
-<h2 id="if-you-still-want-to-learn-options">If You Still Want to Learn Options</h2><p>If you're determined to explore options, do it right:</p>
-
-<ul style="margin:16px 0;padding-left:24px">
-<li>Start with paper trading (simulated, no real money) for at least 3–6 months</li>
-<li>Learn covered calls and cash-secured puts before anything else</li>
-<li>Never risk more than 2–5% of your portfolio on any single options trade</li>
-<li>Understand the full risk profile before placing any trade</li>
-<li>Read at least one complete book on options before trading with real money</li>
-</ul>
-
-<p>Most serious options traders spent years learning before they traded profitably. The good news is that the knowledge is accessible: it just requires patience.</p>
-
-<div><p style="margin:0 0 6px 0;font-size:16px;font-weight:700;line-height:1.3">Options Trading Crash Course</p><p style="margin:0 0 8px 0;font-size:13px;color:var(--color-muted) !important;font-style:italic">by Frank Richmond</p><p style="margin:0;font-size:14px;line-height:1.5;color:var(--color-ink-2) !important">a more accessible beginner introduction covering the core strategies without overwhelming complexity.</p></div></div>
-
-<p>For a full list of tools I personally use and recommend, see the ZarWealth Tools page.</p>
-
-<p><strong>Want the full picture?</strong> This article is part of our <a href="https://zarwealth.tech/investing-guide/">Complete Investing Guide</a> (covering everything from index fund basics to advanced portfolio construction and retirement strategies).</p>
-
-<p>Want to go deeper on this? See <a href="https://www.zarwealth.tech/what-is-quantitative-investing-and-can-ai-do-it-better/">What Is Quantitative Investing and Can AI Do It Better</a>.</p><p>For the full breakdown, read <a href="https://www.zarwealth.tech/how-to-use-ai-to-cut-your-monthly-expenses-by-20/">How to Use AI to Cut Your Monthly Expenses by 20%</a>.</p><h2 id="%F0%9F%93%A5-free-download-the-10-step-financial-independence-checklist">Free download: The 10-Step Financial Independence Checklist</h2><p>The exact roadmap I followed to build my financial foundation. 6 pages, professionally designed, free, no email required.</p>
+<h2 id="%F0%9F%93%A5-free-download-the-10-step-financial-independence-checklist">Free download: The 10-Step Financial Independence Checklist</h2><p>A roadmap to financial independence in ten steps. 6 pages, free, no email required.</p>
 
 <p><a href="https://zarwealth.tech/fi-checklist/">Get the checklist free</a></p>
 
+<h2 id="what-changed">What changed</h2>
+<ul>
+<li>Added a short answer at the top, definitions taken from FINRA's options page and Investor.gov's glossary, two hypothetical worked examples (a $2.00 call and a $1.50 put on a $50.00 stock, with the arithmetic shown), a FAQ and a Sources section.</li>
+<li>Replaced the Apple example ($200 stock, $300 call, "567% gain") with the hypothetical call above. The earlier version used a real company's name with an invented quote and showed a single winning scenario with an invented $300 quote.</li>
+<li>Removed the opening lines about Reddit stories of beginners turning $5,000 into $0 and "legendary wins", and the claim that options are powerful tools "in the right hands".</li>
+<li>Removed the Greeks section (delta, theta, vega, gamma), including the claims that theta is the most important concept for beginners, that most option buyers lose money because of it, and that buying before earnings means paying a volatility premium that collapses. It is replaced with a short section on how premiums change and how positions are closed.</li>
+<li>Removed "Studies consistently show that 70-80% of options expire worthless", the statement that most option buyers lose their entire premium, that sellers profit more often, and the bullet list of retail investor mistakes, because none could be confirmed in a primary source. The risk section now lists the risks FINRA names.</li>
+<li>Removed the descriptions of covered calls as "low-risk", protective puts as "insurance" and cash-secured puts as strategies that "reduce risk", and the line that they are used by experienced investors to reduce risk. Covered calls now point to our covered call article, with FINRA's note that the upside of the shares can be lost.</li>
+<li>Removed the claims that broad index ETFs have a higher long-term expected return than most options strategies and that a diversified portfolio gives better risk-adjusted returns than options. The alternatives section now links to the dollar-cost averaging and diversification articles without those comparisons.</li>
+<li>Removed the learning checklist (paper trade 3-6 months, risk no more than 2-5% of a portfolio per trade, read a complete book), the line about serious traders spending years learning, and the "red flags" list in its old form. It is replaced with questions to ask yourself and the broker approval and disclosure document requirements from FINRA and the OCC.</li>
+<li>Replaced the term table: the "Out of the money" row ("pure time value") was dropped, "Expiration date" no longer says the contract is "worthless if not exercised", and Assignment and At the money were added.</li>
+<li>Removed the book box (Options Trading Crash Course by Frank Richmond), the line about the ZarWealth Tools page, the second "Want the full picture?" guide paragraph (the guide block after the first paragraph stays), and the two "go deeper" links to the quantitative investing and AI expenses articles.</li>
+<li>Kept the link to the beta article and the link to the diversification article; added links to the covered call, margin, volatility and dollar-cost averaging articles. Replaced the old checklist block's wording with the standard text.</li>
+<li>Also removed the "short answer: probably not" line, the claims that professionals and institutions dominate the options market and that retail traders do worse, "unlike stocks, they can expire worthless in days", and the line on buying options to bet on a rise or fall or to protect a position; renamed "The Greeks: What Drives Option Prices" to "What Moves an Option's Price" and "Why Most Option Buyers Lose Money" to "How Buyers and Sellers Can Lose Money" (ids kept).</li>
+</ul>
 
-    </div>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://www.finra.org/investors/investing/investment-products/options" rel="nofollow">Options | FINRA.org</a> (read December 1, 2026; the page shows no date)</li>
+<li><a href="https://www.investor.gov/introduction-investing/investing-basics/glossary/options" rel="nofollow">Options | Investor.gov</a> (read December 1, 2026)</li>
+<li><a href="https://www.theocc.com/company-information/documents-and-archives/options-disclosure-document" rel="nofollow">OCC - Characteristics and Risks of Standardized Options</a> (read December 1, 2026; lists the June 2024 version, effective June 3, 2024)</li>
+</ul>
+<p>Last verified: December 1, 2026.</p>
+</div>
     <!--compartir:abajo--><div class="cierre"><form class="opinion" hidden data-pagina="/what-are-options-investing/" data-destino="https://zarwealth-opiniones.zarkominic.workers.dev" data-gracias="Thanks, we read every message." data-error="That didn&#x27;t go through. Please try again."><fieldset class="opinion-voto"><legend>Was this article helpful?</legend><button type="button" class="boton-voto" data-util="1">Yes</button><button type="button" class="boton-voto" data-util="0">No</button></fieldset><div class="opinion-mas" hidden><label for="opinion-texto">Thanks. Anything we should fix or add?</label><textarea id="opinion-texto" name="texto" rows="3" maxlength="1000"></textarea><div class="opinion-trampa" aria-hidden="true"><input type="text" name="web" tabindex="-1" autocomplete="off"></div><div class="opinion-pie"><button type="submit" class="boton-enviar">Send</button><p class="opinion-nota">Anonymous: we don&#x27;t store your name, email or IP address.</p></div></div><p class="opinion-estado" role="status" aria-live="polite"></p></form><div class="compartir compartir-abajo" role="group" aria-label="Share this article" data-url="https://www.zarwealth.tech/what-are-options-investing/" data-titulo="What Are Options and Should Beginners Avoid Them"><p class="compartir-t">Share this article</p><ul><li><a class="red red-x" href="https://x.com/intent/post?url=https%3A%2F%2Fwww.zarwealth.tech%2Fwhat-are-options-investing%2F&amp;text=What%20Are%20Options%20and%20Should%20Beginners%20Avoid%20Them" target="_blank" rel="noopener" data-red="x" aria-label="Share on X" title="X"><svg aria-hidden="true" focusable="false"><use href="/iconos-redes.svg#x"/></svg></a></li><li><a class="red red-facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.zarwealth.tech%2Fwhat-are-options-investing%2F" target="_blank" rel="noopener" data-red="facebook" aria-label="Share on Facebook" title="Facebook"><svg aria-hidden="true" focusable="false"><use href="/iconos-redes.svg#facebook"/></svg></a></li><li><a class="red red-linkedin" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.zarwealth.tech%2Fwhat-are-options-investing%2F" target="_blank" rel="noopener" data-red="linkedin" aria-label="Share on LinkedIn" title="LinkedIn"><svg aria-hidden="true" focusable="false"><use href="/iconos-redes.svg#linkedin"/></svg></a></li><li><a class="red red-whatsapp" href="https://wa.me/?text=What%20Are%20Options%20and%20Should%20Beginners%20Avoid%20Them%20https%3A%2F%2Fwww.zarwealth.tech%2Fwhat-are-options-investing%2F" target="_blank" rel="noopener" data-red="whatsapp" aria-label="Share on WhatsApp" title="WhatsApp"><svg aria-hidden="true" focusable="false"><use href="/iconos-redes.svg#whatsapp"/></svg></a></li><li><a class="red red-reddit" href="https://www.reddit.com/submit?url=https%3A%2F%2Fwww.zarwealth.tech%2Fwhat-are-options-investing%2F&amp;title=What%20Are%20Options%20and%20Should%20Beginners%20Avoid%20Them" target="_blank" rel="noopener" data-red="reddit" aria-label="Share on Reddit" title="Reddit"><svg aria-hidden="true" focusable="false"><use href="/iconos-redes.svg#reddit"/></svg></a></li><li><a class="red red-correo" href="mailto:?subject=What%20Are%20Options%20and%20Should%20Beginners%20Avoid%20Them&amp;body=What%20Are%20Options%20and%20Should%20Beginners%20Avoid%20Them%0A%0Ahttps%3A%2F%2Fwww.zarwealth.tech%2Fwhat-are-options-investing%2F" data-red="email" aria-label="Email" title="Email"><svg aria-hidden="true" focusable="false"><use href="/iconos-redes.svg#correo"/></svg></a></li><li hidden><button type="button" class="red red-copiar" data-copiar="https://www.zarwealth.tech/what-are-options-investing/" data-hecho="Link copied" aria-label="Copy link" title="Copy link"><svg aria-hidden="true" focusable="false"><use href="/iconos-redes.svg#enlace"/></svg><svg aria-hidden="true" focusable="false"><use href="/iconos-redes.svg#hecho"/></svg></button></li><li hidden><button type="button" class="red red-mas" data-nativo aria-label="More" title="More"><svg aria-hidden="true" focusable="false"><use href="/iconos-redes.svg#mas"/></svg></button></li></ul></div></div><!--/compartir-->
   </article>
 </main>
