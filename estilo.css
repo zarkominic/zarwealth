@@ -325,4 +325,17 @@ footer .mini{font-size:var(--text-xs);color:var(--color-muted)}
 .opinion-estado{margin:var(--space-sm) 0 0;color:var(--color-accent-soft-ink)}
 .opinion-estado:empty{display:none}
 @media (min-width:72rem){ article .cabecera .compartir-arriba ul{justify-content:center} }
-@media (prefers-reduced-motion:reduce){ .red,.boton-voto{transition:none} .red:hover{transform:none} }
+/* aviso de cookies (cookies.js): abajo, sin tapar el texto entero; rechazar pesa lo mismo que aceptar */
+.aviso-cookies{position:fixed;z-index:var(--z-toast);left:var(--gutter);right:var(--gutter);bottom:var(--space-md);
+  max-width:44rem;margin:0 auto;padding:var(--space-md) var(--space-lg);display:flex;flex-wrap:wrap;align-items:center;
+  gap:var(--space-sm) var(--space-lg);background:var(--color-paper);color:var(--color-ink);
+  border:var(--rule-hair) solid var(--color-rule);border-radius:var(--radius-card);box-shadow:var(--shadow-card)}
+.aviso-cookies-texto{flex:1 1 20rem;margin:0;font-size:var(--text-sm)}
+.aviso-cookies-botones{display:flex;gap:var(--space-sm)}
+.aviso-cookies-boton{min-height:44px;min-width:96px;padding:0 var(--space-lg);border-radius:var(--radius-pill);cursor:pointer;
+  font:inherit;font-weight:600;background:var(--color-paper);color:var(--color-ink);
+  border:var(--rule-hair) solid var(--color-ink);transition:transform var(--dur-micro) var(--ease-out)}
+.aviso-cookies-boton:hover{background:var(--color-paper-2)}
+.aviso-cookies-boton:active{transform:scale(.97)}
+.aviso-cookies-boton:focus-visible{outline:2px solid var(--color-focus);outline-offset:2px;transition:none}
+@media (prefers-reduced-motion:reduce){ .red,.boton-voto,.aviso-cookies-boton{transition:none} .red:hover{transform:none} }
