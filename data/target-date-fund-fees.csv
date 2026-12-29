@@ -1,0 +1,91 @@
+fund_series,target_year,ticker,net_expense_ratio_pct,gross_expense_ratio_pct,prospectus_filed,sec_filing
+Vanguard Target Retirement,2030,VTHRX,0.08,0.08,2026-01-28,https://www.sec.gov/Archives/edgar/data/752177/000119312526024962/
+Vanguard Target Retirement,2035,VTTHX,0.08,0.08,2026-01-28,https://www.sec.gov/Archives/edgar/data/752177/000119312526024962/
+Vanguard Target Retirement,2040,VFORX,0.08,0.08,2026-01-28,https://www.sec.gov/Archives/edgar/data/752177/000119312526024962/
+Vanguard Target Retirement,2045,VTIVX,0.08,0.08,2026-01-28,https://www.sec.gov/Archives/edgar/data/752177/000119312526024962/
+Vanguard Target Retirement,2050,VFIFX,0.08,0.08,2026-01-28,https://www.sec.gov/Archives/edgar/data/752177/000119312526024962/
+Vanguard Target Retirement,2055,VFFVX,0.08,0.08,2026-01-28,https://www.sec.gov/Archives/edgar/data/752177/000119312526024962/
+Vanguard Target Retirement,2060,VTTSX,0.08,0.08,2026-01-28,https://www.sec.gov/Archives/edgar/data/752177/000119312526024962/
+Vanguard Target Retirement,2065,VLXVX,0.08,0.08,2026-01-28,https://www.sec.gov/Archives/edgar/data/752177/000119312526024962/
+Vanguard Target Retirement,2070,VSVNX,0.08,0.08,2026-01-28,https://www.sec.gov/Archives/edgar/data/752177/000119312526024962/
+Schwab Target Index,2030,SWYEX,0.08,0.12,2026-07-28,https://www.sec.gov/Archives/edgar/data/904333/000088454626000349/
+Schwab Target Index,2035,SWYFX,0.08,0.13,2026-07-28,https://www.sec.gov/Archives/edgar/data/904333/000088454626000349/
+Schwab Target Index,2040,SWYGX,0.08,0.12,2026-07-28,https://www.sec.gov/Archives/edgar/data/904333/000088454626000349/
+Schwab Target Index,2045,SWYHX,0.08,0.13,2026-07-28,https://www.sec.gov/Archives/edgar/data/904333/000088454626000349/
+Schwab Target Index,2050,SWYMX,0.08,0.13,2026-07-28,https://www.sec.gov/Archives/edgar/data/904333/000088454626000349/
+Schwab Target Index,2055,SWYJX,0.08,0.13,2026-07-28,https://www.sec.gov/Archives/edgar/data/904333/000088454626000349/
+Schwab Target Index,2060,SWYNX,0.08,0.13,2026-07-28,https://www.sec.gov/Archives/edgar/data/904333/000088454626000349/
+Schwab Target Index,2065,SWYOX,0.08,0.13,2026-07-28,https://www.sec.gov/Archives/edgar/data/904333/000088454626000349/
+Schwab Target Index,2070,SWYPX,0.08,0.16,2026-07-28,https://www.sec.gov/Archives/edgar/data/904333/000088454626000349/
+Fidelity Freedom Index,2030,FXIFX,0.12,0.12,2026-05-26,https://www.sec.gov/Archives/edgar/data/880195/000088019526000372/
+Fidelity Freedom Index,2035,FIHFX,0.12,0.12,2026-05-26,https://www.sec.gov/Archives/edgar/data/880195/000088019526000372/
+Fidelity Freedom Index,2040,FBIFX,0.12,0.12,2026-05-26,https://www.sec.gov/Archives/edgar/data/880195/000088019526000372/
+Fidelity Freedom Index,2045,FIOFX,0.12,0.12,2026-05-26,https://www.sec.gov/Archives/edgar/data/880195/000088019526000372/
+Fidelity Freedom Index,2050,FIPFX,0.12,0.12,2026-05-26,https://www.sec.gov/Archives/edgar/data/880195/000088019526000372/
+Fidelity Freedom Index,2055,FDEWX,0.12,0.12,2026-05-26,https://www.sec.gov/Archives/edgar/data/880195/000088019526000372/
+Fidelity Freedom Index,2060,FDKLX,0.12,0.12,2026-05-26,https://www.sec.gov/Archives/edgar/data/880195/000088019526000372/
+Fidelity Freedom Index,2065,FFIJX,0.12,0.12,2026-05-26,https://www.sec.gov/Archives/edgar/data/880195/000088019526000372/
+Fidelity Freedom Index,2070,FRBVX,0.12,0.12,2026-05-26,https://www.sec.gov/Archives/edgar/data/880195/000088019526000372/
+BlackRock LifePath Index (Class K),2030,LINKX,0.09,0.12,2026-04-30,https://www.sec.gov/Archives/edgar/data/893818/000119312526197798/
+BlackRock LifePath Index (Class K),2035,LIJKX,0.09,0.12,2026-04-30,https://www.sec.gov/Archives/edgar/data/893818/000119312526197798/
+BlackRock LifePath Index (Class K),2040,LIKKX,0.09,0.13,2026-04-30,https://www.sec.gov/Archives/edgar/data/893818/000119312526197798/
+BlackRock LifePath Index (Class K),2045,LIHKX,0.09,0.13,2026-04-30,https://www.sec.gov/Archives/edgar/data/893818/000119312526197798/
+BlackRock LifePath Index (Class K),2050,LIPKX,0.09,0.13,2026-04-30,https://www.sec.gov/Archives/edgar/data/893818/000119312526197798/
+BlackRock LifePath Index (Class K),2055,LIVKX,0.09,0.13,2026-04-30,https://www.sec.gov/Archives/edgar/data/893818/000119312526197798/
+BlackRock LifePath Index (Class K),2060,LIZKX,0.09,0.13,2026-04-30,https://www.sec.gov/Archives/edgar/data/893818/000119312526197798/
+BlackRock LifePath Index (Class K),2065,LIWKX,0.09,0.13,2026-04-30,https://www.sec.gov/Archives/edgar/data/893818/000119312526197798/
+BlackRock LifePath Index (Class K),2070,LIYKX,0.09,0.27,2026-04-30,https://www.sec.gov/Archives/edgar/data/893818/000119312526197798/
+State Street Target Retirement (Class K),2030,SSBYX,0.09,0.2,2026-04-24,https://www.sec.gov/Archives/edgar/data/1107414/000119312526177471/
+State Street Target Retirement (Class K),2035,SSCKX,0.09,0.17,2026-04-24,https://www.sec.gov/Archives/edgar/data/1107414/000119312526177471/
+State Street Target Retirement (Class K),2040,SSCQX,0.09,0.15,2026-04-24,https://www.sec.gov/Archives/edgar/data/1107414/000119312526177471/
+State Street Target Retirement (Class K),2045,SSDEX,0.09,0.15,2026-04-24,https://www.sec.gov/Archives/edgar/data/1107414/000119312526177471/
+State Street Target Retirement (Class K),2050,SSDLX,0.09,0.15,2026-04-24,https://www.sec.gov/Archives/edgar/data/1107414/000119312526177471/
+State Street Target Retirement (Class K),2055,SSDQX,0.09,0.16,2026-04-24,https://www.sec.gov/Archives/edgar/data/1107414/000119312526177471/
+State Street Target Retirement (Class K),2060,SSDYX,0.09,0.18,2026-04-24,https://www.sec.gov/Archives/edgar/data/1107414/000119312526177471/
+State Street Target Retirement (Class K),2065,SSFKX,0.09,0.21,2026-04-24,https://www.sec.gov/Archives/edgar/data/1107414/000119312526177471/
+State Street Target Retirement (Class K),2070,SSGNX,0.09,0.95,2026-04-24,https://www.sec.gov/Archives/edgar/data/1107414/000119312526177471/
+T. Rowe Price Retirement Blend,2030,TBLWX,0.38,0.38,2026-07-27,https://www.sec.gov/Archives/edgar/data/1177017/000199937126015955/
+T. Rowe Price Retirement Blend,2035,TBLYX,0.4,0.4,2026-07-27,https://www.sec.gov/Archives/edgar/data/1177017/000199937126015955/
+T. Rowe Price Retirement Blend,2040,TRBLX,0.41,0.41,2026-07-27,https://www.sec.gov/Archives/edgar/data/1177017/000199937126015955/
+T. Rowe Price Retirement Blend,2045,TRBQX,0.41,0.41,2026-07-27,https://www.sec.gov/Archives/edgar/data/1177017/000199937126015955/
+T. Rowe Price Retirement Blend,2050,TRBSX,0.43,0.43,2026-07-27,https://www.sec.gov/Archives/edgar/data/1177017/000199937126015955/
+T. Rowe Price Retirement Blend,2055,TRBOX,0.43,0.43,2026-07-27,https://www.sec.gov/Archives/edgar/data/1177017/000199937126015955/
+T. Rowe Price Retirement Blend,2060,TRBNX,0.44,0.44,2026-07-27,https://www.sec.gov/Archives/edgar/data/1177017/000199937126015955/
+T. Rowe Price Retirement Blend,2065,TRBPX,0.44,0.44,2026-07-27,https://www.sec.gov/Archives/edgar/data/1177017/000199937126015955/
+T. Rowe Price Retirement Blend,2070,TRPQX,0.44,0.44,2026-07-27,https://www.sec.gov/Archives/edgar/data/1177017/000199937126015955/
+T. Rowe Price Retirement,2030,TRRCX,0.55,0.55,2026-07-27,https://www.sec.gov/Archives/edgar/data/1177017/000199937126015941/
+T. Rowe Price Retirement,2035,TRRJX,0.58,0.58,2026-07-27,https://www.sec.gov/Archives/edgar/data/1177017/000199937126015941/
+T. Rowe Price Retirement,2040,TRRDX,0.59,0.59,2026-07-27,https://www.sec.gov/Archives/edgar/data/1177017/000199937126015941/
+T. Rowe Price Retirement,2045,TRRKX,0.6,0.6,2026-07-27,https://www.sec.gov/Archives/edgar/data/1177017/000199937126015941/
+T. Rowe Price Retirement,2050,TRRMX,0.62,0.62,2026-07-27,https://www.sec.gov/Archives/edgar/data/1177017/000199937126015941/
+T. Rowe Price Retirement,2055,TRRNX,0.63,0.63,2026-07-27,https://www.sec.gov/Archives/edgar/data/1177017/000199937126015941/
+T. Rowe Price Retirement,2060,TRRLX,0.64,0.64,2026-07-27,https://www.sec.gov/Archives/edgar/data/1177017/000199937126015941/
+T. Rowe Price Retirement,2065,TRSJX,0.64,0.64,2026-07-27,https://www.sec.gov/Archives/edgar/data/1177017/000199937126015941/
+T. Rowe Price Retirement,2070,TRVSX,0.64,0.64,2026-07-27,https://www.sec.gov/Archives/edgar/data/1177017/000199937126015941/
+American Funds Target Date (Class R-6),2030,RFETX,0.33,0.33,2025-12-31,https://www.sec.gov/Archives/edgar/data/1380175/000005193125001558/
+American Funds Target Date (Class R-6),2035,RFFTX,0.34,0.34,2025-12-31,https://www.sec.gov/Archives/edgar/data/1380175/000005193125001558/
+American Funds Target Date (Class R-6),2040,RFGTX,0.36,0.36,2025-12-31,https://www.sec.gov/Archives/edgar/data/1380175/000005193125001558/
+American Funds Target Date (Class R-6),2045,RFHTX,0.37,0.37,2025-12-31,https://www.sec.gov/Archives/edgar/data/1380175/000005193125001558/
+American Funds Target Date (Class R-6),2050,RFITX,0.37,0.37,2025-12-31,https://www.sec.gov/Archives/edgar/data/1380175/000005193125001558/
+American Funds Target Date (Class R-6),2055,RFKTX,0.38,0.38,2025-12-31,https://www.sec.gov/Archives/edgar/data/1380175/000005193125001558/
+American Funds Target Date (Class R-6),2060,RFUTX,0.39,0.39,2025-12-31,https://www.sec.gov/Archives/edgar/data/1380175/000005193125001558/
+American Funds Target Date (Class R-6),2065,RFVTX,0.39,0.39,2025-12-31,https://www.sec.gov/Archives/edgar/data/1380175/000005193125001558/
+American Funds Target Date (Class R-6),2070,RFBFX,0.39,0.39,2025-12-31,https://www.sec.gov/Archives/edgar/data/1380175/000005193125001558/
+American Funds Target Date (Class A),2030,AAETX,0.66,0.66,2025-12-31,https://www.sec.gov/Archives/edgar/data/1380175/000005193125001558/
+American Funds Target Date (Class A),2035,AAFTX,0.67,0.67,2025-12-31,https://www.sec.gov/Archives/edgar/data/1380175/000005193125001558/
+American Funds Target Date (Class A),2040,AAGTX,0.68,0.68,2025-12-31,https://www.sec.gov/Archives/edgar/data/1380175/000005193125001558/
+American Funds Target Date (Class A),2045,AAHTX,0.69,0.69,2025-12-31,https://www.sec.gov/Archives/edgar/data/1380175/000005193125001558/
+American Funds Target Date (Class A),2050,AALTX,0.69,0.69,2025-12-31,https://www.sec.gov/Archives/edgar/data/1380175/000005193125001558/
+American Funds Target Date (Class A),2055,AAMTX,0.7,0.7,2025-12-31,https://www.sec.gov/Archives/edgar/data/1380175/000005193125001558/
+American Funds Target Date (Class A),2060,AANTX,0.72,0.72,2025-12-31,https://www.sec.gov/Archives/edgar/data/1380175/000005193125001558/
+American Funds Target Date (Class A),2065,AAOTX,0.73,0.73,2025-12-31,https://www.sec.gov/Archives/edgar/data/1380175/000005193125001558/
+American Funds Target Date (Class A),2070,AAFJX,0.77,0.77,2025-12-31,https://www.sec.gov/Archives/edgar/data/1380175/000005193125001558/
+Fidelity Freedom,2030,FFFEX,0.61,0.61,2026-05-26,https://www.sec.gov/Archives/edgar/data/880195/000088019526000371/
+Fidelity Freedom,2035,FFTHX,0.63,0.63,2026-05-26,https://www.sec.gov/Archives/edgar/data/880195/000088019526000371/
+Fidelity Freedom,2040,FFFFX,0.66,0.66,2026-05-26,https://www.sec.gov/Archives/edgar/data/880195/000088019526000371/
+Fidelity Freedom,2045,FFFGX,0.68,0.68,2026-05-26,https://www.sec.gov/Archives/edgar/data/880195/000088019526000371/
+Fidelity Freedom,2050,FFFHX,0.68,0.68,2026-05-26,https://www.sec.gov/Archives/edgar/data/880195/000088019526000371/
+Fidelity Freedom,2055,FDEEX,0.68,0.68,2026-05-26,https://www.sec.gov/Archives/edgar/data/880195/000088019526000371/
+Fidelity Freedom,2060,FDKVX,0.68,0.68,2026-05-26,https://www.sec.gov/Archives/edgar/data/880195/000088019526000371/
+Fidelity Freedom,2065,FFSFX,0.68,0.68,2026-05-26,https://www.sec.gov/Archives/edgar/data/880195/000088019526000371/
+Fidelity Freedom,2070,FRBDX,0.68,0.68,2026-05-26,https://www.sec.gov/Archives/edgar/data/880195/000088019526000371/
